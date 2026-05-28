@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #C65628;
+  --navy: #243859;
+  --success: #2B8B56;
+  --danger: #D93737;
+  --bg: #F4F7FF;
+}
+
+html, body { height: 100%; }
+body { background-color: var(--bg); color: #111827; }
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #d1d5db; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background: #9ca3af; }
+
+/* Clean table */
+table { border-collapse: collapse; }

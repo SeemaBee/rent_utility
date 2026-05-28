@@ -1,0 +1,25 @@
+const COLORS = {
+  primary: '#C65628',
+  primary25: '#C6562825',
+  primaryLight: '#FFAC8B',
+  secondary: '#243859',
+  secondaryLight: '#A3BDE8',
+  textPrimary: '#243859',
+  placeholderText: '#9E9E9E',
+  background: '#E2EDFF',
+  backgroundLight: '#637EAA',
+  cardBackground: '#f1f8f2',
+  inputBackground: '#FFFFFF', //'#f4faf5',
+  border: '#A3BDE8',
+  grey: '#4D4D4D',
+  white: '#ffffff',
+  black: '#000000',
+  error: '#D93737',
+  transparent: 'transparent',
+  success: '#2B8B56',
+  disabled: '#505050',
+  yellow: '#CC9D1C',
+  topTabColor: '#F0F0F0',
+};
+
+export default COLORS;
